@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "brands": {
     "Hyundai": {
       "ok": true,
-      "rows": 13,
+      "rows": 12,
       "pdfs": 0,
       "error": null
     },
